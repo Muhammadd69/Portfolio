@@ -133,8 +133,8 @@ for (let i = 0; i < formInputs.length; i++) {
 }
 
 // === TELEGRAM BOTGA YUBORISH KODI ===
-const TELEGRAM_BOT_TOKEN = '7882829368:AAEH3pJtkw27EN1jjaNoySSxdUR_7i3kg8U'; // Sizning bot tokeningiz
-const TELEGRAM_CHAT_ID = '6654518825'; // O'zingizning chat_id (raqam ko'rinishida)
+const TELEGRAM_BOT_TOKEN = '7483249345:AAHMTRqT89CIrU9PZUCX642vFNHxeqAkFms'; // Sizning bot tokeningiz
+const TELEGRAM_CHAT_ID = '6549231600'; // O'zingizning chat_id (raqam ko'rinishida)
 
 // === TOAST FUNKSIYASI ===
 function showToast(message, type = 'success') {
